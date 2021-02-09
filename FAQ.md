@@ -1,4 +1,4 @@
-### `Uncaught SyntaxError: await is only valid in async function`
+### `await`利用時に、`Uncaught SyntaxError: await is only valid in async function`のエラーが出る
 
 本書記載のサンプルコードをREPLで実行した際にこのエラーが出た場合は、REPL起動時に`--experimental-repl-await`フラグを指定しているか確認してください。
 
